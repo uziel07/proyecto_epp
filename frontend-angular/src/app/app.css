@@ -1,0 +1,39 @@
+.main-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  margin-bottom: 30px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #eee;
+}
+
+header h1 {
+  color: #1e293b;
+  margin: 0;
+  font-size: 2.5rem;
+}
+
+header p {
+  color: #64748b;
+  margin-top: 10px;
+}
+
+main {
+  flex: 1;
+}
+
+footer {
+  margin-top: 50px;
+  padding: 20px;
+  color: #94a3b8;
+  font-size: 0.9rem;
+  border-top: 1px solid #eee;
+}
