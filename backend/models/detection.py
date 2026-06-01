@@ -11,7 +11,16 @@ class Detection(BaseModel):
     y2: float
 
 
+class PersonDetection(BaseModel):
+    box: list[float]
+    status: str
+    confidence: float
+
+
 class DetectionResponse(BaseModel):
     success: bool
     detections: list[Detection]
+    people: list[PersonDetection]
     count: int
+    count_with_helmet: int
+    count_without_helmet: int

@@ -1,0 +1,12 @@
+train: ../dataset/train/images
+val: ../dataset/valid/images
+
+nc: 2
+names: ['head', 'helmet']
+
+roboflow:
+  workspace: myspace-vd9jy
+  project: deteccion-de-cascos-y-cabezas-9qly7
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/myspace-vd9jy/deteccion-de-cascos-y-cabezas-9qly7/dataset/1
